@@ -1,0 +1,370 @@
+:root {
+    --fmpsc-blue: #003366;
+    --fmpsc-yellow: #FFD700;
+    --fmpsc-light: #F5F7FA;
+    --fmpsc-dark: #1A2E40;
+    --white: #FFFFFF;
+    --light-gray: #F8F9FA;
+    --medium-gray: #E9ECEF;
+    --error-red: #DC3545;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: var(--fmpsc-light);
+    min-height: 100vh;
+}
+
+.login-container {
+    max-width: 700px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: var(--white);
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.hamburger-menu {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    width: 24px;
+    height: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.hamburger-menu span {
+    display: block;
+    height: 3px;
+    width: 100%;
+    background: var(--fmpsc-blue);
+    border-radius: 2px;
+    transition: all 0.3s;
+}
+
+.hamburger-menu:hover span {
+    background: var(--fmpsc-dark);
+}
+
+.login-logo {
+    display: block;
+    width: 180px;
+    margin: 0 auto 1.5rem;
+}
+
+.login-title {
+    color: var(--fmpsc-blue);
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.user-toggle {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 1.5rem;
+}
+
+.user-toggle button {
+    flex: 1;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 8px;
+    background: var(--medium-gray);
+    color: var(--fmpsc-dark);
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.user-toggle button.active {
+    background: var(--fmpsc-blue);
+    color: var(--white);
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--fmpsc-blue);
+    font-weight: 500;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.875rem 1rem;
+    border: 2px solid var(--medium-gray);
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 0.875rem;
+    background: var(--fmpsc-blue);
+    color: var(--white);
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-login:hover {
+    background: var(--fmpsc-dark);
+}
+
+.forgot-password {
+    display: block;
+    text-align: center;
+    margin-top: 1.5rem;
+    color: var(--fmpsc-blue);
+    text-decoration: none;
+}
+
+.error-message {
+    color: var(--error-red);
+    background: rgba(220, 53, 69, 0.1);
+    padding: 0.75rem;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+/* Estilos adicionais incorporados de estilo.css */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #bdf2ff;
+    margin: 0;
+    padding: 30px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: whitesmoke;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.itens {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.item {
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 10px;
+}
+/**/
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.8);
+}
+
+.modal-conteudo {
+    background-color: white;
+    margin: 5% auto;
+    padding: 20px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 600px;
+    position: relative;
+    text-align: center;
+}
+
+.modal-conteudo img {
+    width: 150px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.fechar {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    color: #aaa;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.fechar:hover {
+    color: black;
+}
+/**/
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.formulario .grupo-campo {
+    margin-bottom: 15px;
+}
+
+.formulario label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #444;
+}
+
+.formulario input[type="text"],
+.formulario input[type="file"],
+.formulario .botao {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+.formulario .botao {
+    background-color: gray;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.formulario .botao:hover {
+    background-color: #022e00;
+}
+
+
+/* Ajustes visuais modernos */
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-top: 8px;
+    margin-bottom: 16px;
+    box-sizing: border-box;
+}
+
+.btn-login {
+    display: inline-block;
+    background-color: #003366;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    font-weight: bold;
+}
+
+.btn-login:hover {
+    background-color: #002244;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+h2, h3 {
+    color: #003366;
+    margin-bottom: 20px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    background: #f0f0f0;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+.login-title img {
+    display: block;
+    margin: 0 auto;
+}
+
+.logout-btn {
+    background-color: #DC3545;
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.logout-btn:hover {
+    background-color: #c82333;
+}
+
+
+.logo-container img {
+    display: block;
+    margin: 0 auto;
+}
+
+
+.logo-container {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.logo-container img {
+    display: block;
+    margin: 0 auto;
+    width: 50px;
+    height: auto;
+}
+
+
+.icone-container {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.icone-container img {
+    display: block;
+    margin: 0 auto;
+    width: 40px;
+    height: auto;
+}
